@@ -87,7 +87,7 @@ def _format_tweet(url: str) -> str:
     """
     return (
         f"look what my Claude Code session just did — {url}\n\n"
-        "(yoru — audit-grade trails for AI coding agents)"
+        "(yoru.sh — audit-grade trails for AI coding agents)"
     )
 
 

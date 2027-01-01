@@ -131,7 +131,7 @@ def _build_parser() -> argparse.ArgumentParser:
 
     p_share = subparsers.add_parser(
         "share",
-        help="Flip a session public and copy its /s/<id> URL to the clipboard.",
+        help="Flip a session public and copy its yoru.sh/s/<id> URL to the clipboard.",
     )
     p_share.add_argument(
         "session_id",
